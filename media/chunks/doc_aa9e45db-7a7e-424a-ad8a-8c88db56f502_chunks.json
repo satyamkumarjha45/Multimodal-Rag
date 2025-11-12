@@ -1,0 +1,425 @@
+[
+  {
+    "chunk_id": "eae23749-f378-4cf0-8101-e5ffcfa487d3",
+    "text": "Generative AI - Fundamentals",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 28,
+    "token_count": 6,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/aa9e45db-7a7e-424a-ad8a-8c88db56f502_img_1_IYV0Bb1.png",
+        "description": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration. The main subject is a stylized, symmetrical human-like face or mask, rendered with a metallic or digital texture. The face is distinctly split into two vibrant, contrasting colors: teal/blue on the left side and magenta/pink on the right side, with a subtle golden/yellowish glow around the eyes, giving them a robotic appearance. Intricate circuit board patterns, resembling electronic traces and components, are visible across the entire surface of the face, emphasizing its technological nature. Centered on the forehead is a prominent, glowing white square chip-like element containing the white text \"AI\" (OCR: AI). Below this chip, fine lines suggest electrical pins or connections, integrating it directly into the face. The background is dark black, subtly illuminated by faint, glowing circuit board patterns in various colors (pink, blue, yellow, green), extending the d...",
+        "alt_text": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://openai.com/research",
+        "anchor_text": "https://openai.com/research",
+        "context": "Learn more: https://openai.com/research"
+      }
+    ],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "028a5a8f-2272-4b8f-8150-0873d481222e",
+    "text": "What is Generative AI?",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 22,
+    "token_count": 6,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/aa9e45db-7a7e-424a-ad8a-8c88db56f502_img_1_IYV0Bb1.png",
+        "description": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration. The main subject is a stylized, symmetrical human-like face or mask, rendered with a metallic or digital texture. The face is distinctly split into two vibrant, contrasting colors: teal/blue on the left side and magenta/pink on the right side, with a subtle golden/yellowish glow around the eyes, giving them a robotic appearance. Intricate circuit board patterns, resembling electronic traces and components, are visible across the entire surface of the face, emphasizing its technological nature. Centered on the forehead is a prominent, glowing white square chip-like element containing the white text \"AI\" (OCR: AI). Below this chip, fine lines suggest electrical pins or connections, integrating it directly into the face. The background is dark black, subtly illuminated by faint, glowing circuit board patterns in various colors (pink, blue, yellow, green), extending the d...",
+        "alt_text": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://openai.com/research",
+        "anchor_text": "https://openai.com/research",
+        "context": "Learn more: https://openai.com/research"
+      }
+    ],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "3e0789d1-f586-43b5-b45e-239511a2fb11",
+    "text": "Generative AI creates new content from learned patterns.",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 56,
+    "token_count": 10,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/aa9e45db-7a7e-424a-ad8a-8c88db56f502_img_1_IYV0Bb1.png",
+        "description": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration. The main subject is a stylized, symmetrical human-like face or mask, rendered with a metallic or digital texture. The face is distinctly split into two vibrant, contrasting colors: teal/blue on the left side and magenta/pink on the right side, with a subtle golden/yellowish glow around the eyes, giving them a robotic appearance. Intricate circuit board patterns, resembling electronic traces and components, are visible across the entire surface of the face, emphasizing its technological nature. Centered on the forehead is a prominent, glowing white square chip-like element containing the white text \"AI\" (OCR: AI). Below this chip, fine lines suggest electrical pins or connections, integrating it directly into the face. The background is dark black, subtly illuminated by faint, glowing circuit board patterns in various colors (pink, blue, yellow, green), extending the d...",
+        "alt_text": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://openai.com/research",
+        "anchor_text": "https://openai.com/research",
+        "context": "Learn more: https://openai.com/research"
+      }
+    ],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "5373a2d8-c72e-4b18-a6e4-3813d34d3c82",
+    "text": "Learn more: https://openai.com/research",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 39,
+    "token_count": 10,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/aa9e45db-7a7e-424a-ad8a-8c88db56f502_img_1_IYV0Bb1.png",
+        "description": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration. The main subject is a stylized, symmetrical human-like face or mask, rendered with a metallic or digital texture. The face is distinctly split into two vibrant, contrasting colors: teal/blue on the left side and magenta/pink on the right side, with a subtle golden/yellowish glow around the eyes, giving them a robotic appearance. Intricate circuit board patterns, resembling electronic traces and components, are visible across the entire surface of the face, emphasizing its technological nature. Centered on the forehead is a prominent, glowing white square chip-like element containing the white text \"AI\" (OCR: AI). Below this chip, fine lines suggest electrical pins or connections, integrating it directly into the face. The background is dark black, subtly illuminated by faint, glowing circuit board patterns in various colors (pink, blue, yellow, green), extending the d...",
+        "alt_text": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://openai.com/research",
+        "anchor_text": "https://openai.com/research",
+        "context": "Learn more: https://openai.com/research"
+      }
+    ],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "5650059d-35d4-4640-8d73-d16b421a12ac",
+    "text": "Popular Models:",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 15,
+    "token_count": 3,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/aa9e45db-7a7e-424a-ad8a-8c88db56f502_img_1_IYV0Bb1.png",
+        "description": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration. The main subject is a stylized, symmetrical human-like face or mask, rendered with a metallic or digital texture. The face is distinctly split into two vibrant, contrasting colors: teal/blue on the left side and magenta/pink on the right side, with a subtle golden/yellowish glow around the eyes, giving them a robotic appearance. Intricate circuit board patterns, resembling electronic traces and components, are visible across the entire surface of the face, emphasizing its technological nature. Centered on the forehead is a prominent, glowing white square chip-like element containing the white text \"AI\" (OCR: AI). Below this chip, fine lines suggest electrical pins or connections, integrating it directly into the face. The background is dark black, subtly illuminated by faint, glowing circuit board patterns in various colors (pink, blue, yellow, green), extending the d...",
+        "alt_text": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://openai.com/research",
+        "anchor_text": "https://openai.com/research",
+        "context": "Learn more: https://openai.com/research"
+      }
+    ],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "37bf5af2-c67f-4592-a0c1-3c3e9c8ce321",
+    "text": "| Model | Type | Use Case |",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 27,
+    "token_count": 8,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/aa9e45db-7a7e-424a-ad8a-8c88db56f502_img_1_IYV0Bb1.png",
+        "description": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration. The main subject is a stylized, symmetrical human-like face or mask, rendered with a metallic or digital texture. The face is distinctly split into two vibrant, contrasting colors: teal/blue on the left side and magenta/pink on the right side, with a subtle golden/yellowish glow around the eyes, giving them a robotic appearance. Intricate circuit board patterns, resembling electronic traces and components, are visible across the entire surface of the face, emphasizing its technological nature. Centered on the forehead is a prominent, glowing white square chip-like element containing the white text \"AI\" (OCR: AI). Below this chip, fine lines suggest electrical pins or connections, integrating it directly into the face. The background is dark black, subtly illuminated by faint, glowing circuit board patterns in various colors (pink, blue, yellow, green), extending the d...",
+        "alt_text": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://openai.com/research",
+        "anchor_text": "https://openai.com/research",
+        "context": "Learn more: https://openai.com/research"
+      }
+    ],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "8ed55d4e-3fa0-4e42-a233-80d9a4d0dbfb",
+    "text": "|-----------|--------------|-----------------|",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 46,
+    "token_count": 8,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/aa9e45db-7a7e-424a-ad8a-8c88db56f502_img_1_IYV0Bb1.png",
+        "description": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration. The main subject is a stylized, symmetrical human-like face or mask, rendered with a metallic or digital texture. The face is distinctly split into two vibrant, contrasting colors: teal/blue on the left side and magenta/pink on the right side, with a subtle golden/yellowish glow around the eyes, giving them a robotic appearance. Intricate circuit board patterns, resembling electronic traces and components, are visible across the entire surface of the face, emphasizing its technological nature. Centered on the forehead is a prominent, glowing white square chip-like element containing the white text \"AI\" (OCR: AI). Below this chip, fine lines suggest electrical pins or connections, integrating it directly into the face. The background is dark black, subtly illuminated by faint, glowing circuit board patterns in various colors (pink, blue, yellow, green), extending the d...",
+        "alt_text": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://openai.com/research",
+        "anchor_text": "https://openai.com/research",
+        "context": "Learn more: https://openai.com/research"
+      }
+    ],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "ae4a65fa-14d2-45f6-8860-53b85b827849",
+    "text": "| GPT-4 | Text | Chat, Writing |",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 32,
+    "token_count": 12,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/aa9e45db-7a7e-424a-ad8a-8c88db56f502_img_1_IYV0Bb1.png",
+        "description": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration. The main subject is a stylized, symmetrical human-like face or mask, rendered with a metallic or digital texture. The face is distinctly split into two vibrant, contrasting colors: teal/blue on the left side and magenta/pink on the right side, with a subtle golden/yellowish glow around the eyes, giving them a robotic appearance. Intricate circuit board patterns, resembling electronic traces and components, are visible across the entire surface of the face, emphasizing its technological nature. Centered on the forehead is a prominent, glowing white square chip-like element containing the white text \"AI\" (OCR: AI). Below this chip, fine lines suggest electrical pins or connections, integrating it directly into the face. The background is dark black, subtly illuminated by faint, glowing circuit board patterns in various colors (pink, blue, yellow, green), extending the d...",
+        "alt_text": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://openai.com/research",
+        "anchor_text": "https://openai.com/research",
+        "context": "Learn more: https://openai.com/research"
+      }
+    ],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "b9ab78f1-525c-4b73-9ee5-d50a0d115a3a",
+    "text": "| DALL-E | Image | Image creation |",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 35,
+    "token_count": 10,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/aa9e45db-7a7e-424a-ad8a-8c88db56f502_img_1_IYV0Bb1.png",
+        "description": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration. The main subject is a stylized, symmetrical human-like face or mask, rendered with a metallic or digital texture. The face is distinctly split into two vibrant, contrasting colors: teal/blue on the left side and magenta/pink on the right side, with a subtle golden/yellowish glow around the eyes, giving them a robotic appearance. Intricate circuit board patterns, resembling electronic traces and components, are visible across the entire surface of the face, emphasizing its technological nature. Centered on the forehead is a prominent, glowing white square chip-like element containing the white text \"AI\" (OCR: AI). Below this chip, fine lines suggest electrical pins or connections, integrating it directly into the face. The background is dark black, subtly illuminated by faint, glowing circuit board patterns in various colors (pink, blue, yellow, green), extending the d...",
+        "alt_text": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://openai.com/research",
+        "anchor_text": "https://openai.com/research",
+        "context": "Learn more: https://openai.com/research"
+      }
+    ],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "97f1ba89-4685-4917-9930-2fa6aa4f1958",
+    "text": "| Whisper | Audio | Transcription |",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 35,
+    "token_count": 8,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/aa9e45db-7a7e-424a-ad8a-8c88db56f502_img_1_IYV0Bb1.png",
+        "description": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration. The main subject is a stylized, symmetrical human-like face or mask, rendered with a metallic or digital texture. The face is distinctly split into two vibrant, contrasting colors: teal/blue on the left side and magenta/pink on the right side, with a subtle golden/yellowish glow around the eyes, giving them a robotic appearance. Intricate circuit board patterns, resembling electronic traces and components, are visible across the entire surface of the face, emphasizing its technological nature. Centered on the forehead is a prominent, glowing white square chip-like element containing the white text \"AI\" (OCR: AI). Below this chip, fine lines suggest electrical pins or connections, integrating it directly into the face. The background is dark black, subtly illuminated by faint, glowing circuit board patterns in various colors (pink, blue, yellow, green), extending the d...",
+        "alt_text": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://openai.com/research",
+        "anchor_text": "https://openai.com/research",
+        "context": "Learn more: https://openai.com/research"
+      }
+    ],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "76753239-06cc-4d16-945d-52cb3fee8eb5",
+    "text": "Key Resources:",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 14,
+    "token_count": 3,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/aa9e45db-7a7e-424a-ad8a-8c88db56f502_img_1_IYV0Bb1.png",
+        "description": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration. The main subject is a stylized, symmetrical human-like face or mask, rendered with a metallic or digital texture. The face is distinctly split into two vibrant, contrasting colors: teal/blue on the left side and magenta/pink on the right side, with a subtle golden/yellowish glow around the eyes, giving them a robotic appearance. Intricate circuit board patterns, resembling electronic traces and components, are visible across the entire surface of the face, emphasizing its technological nature. Centered on the forehead is a prominent, glowing white square chip-like element containing the white text \"AI\" (OCR: AI). Below this chip, fine lines suggest electrical pins or connections, integrating it directly into the face. The background is dark black, subtly illuminated by faint, glowing circuit board patterns in various colors (pink, blue, yellow, green), extending the d...",
+        "alt_text": "This image is a conceptual digital artwork representing Artificial Intelligence (AI) and human-computer integration",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://openai.com/research",
+        "anchor_text": "https://openai.com/research",
+        "context": "Learn more: https://openai.com/research"
+      }
+    ],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "c9282fcf-9f60-4fcb-b390-a6d09d8f9f61",
+    "text": "Generative AI is a rapidly growing field of artificial intelligence that focuses on creating new content such as text, images, music, code, and videos. Unlike traditional AI systems that only analyze or classify data, generative AI has the ability to generate original outputs that mimic human creativity. It uses advanced machine learning models, especially deep learning and neural networks, to learn patterns from large datasets and produce new data with similar characteristics.",
+    "page_number": 2,
+    "chunk_index": 0,
+    "char_count": 482,
+    "token_count": 84,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "1c0b1067-50f8-4e63-9de8-32ebf2996dd7",
+    "text": "The foundation of generative AI lies in generative models, particularly Generative Adversarial Networks (GANs) and transformers. GANs consist of two neural networks — a generator that creates data and a discriminator that evaluates it. These two systems work together, gradually improving the quality of the generated output. On the other hand, transformer-based models like GPT (Generative Pre-trained Transformer) and DALL·E are capable of understanding language, context, and visual data to produce text or images that are almost indistinguishable from human-created content.",
+    "page_number": 2,
+    "chunk_index": 0,
+    "char_count": 578,
+    "token_count": 112,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "eb984661-70e5-4e48-98ca-4b11cac23bbb",
+    "text": "Generative AI has found applications in a wide range of fields. In content creation, it helps generate articles, blogs, and marketing copy, saving time and effort. In design and art, tools like DALL·E and Midjourney allow artists to create stunning visuals from",
+    "page_number": 2,
+    "chunk_index": 0,
+    "char_count": 261,
+    "token_count": 55,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "069cdfff-a1ff-49d6-9c91-7f025f3cdcd9",
+    "text": "simple text prompts. In music, AI models can compose melodies or entire songs in different styles. In software development, AI tools like GitHub Copilot assist programmers by generating code suggestions. Additionally, in healthcare, generative AI is being used to model proteins, design drugs, and simulate medical data for research.",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 333,
+    "token_count": 61,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "35598758-301f-473d-86ac-dcab8f1e1b8a",
+    "text": "One of the major advantages of generative AI is efficiency and creativity",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 73,
+    "token_count": 13,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "c9099ce0-c67f-4770-a89d-f98e03b4f95e",
+    "text": "enhancement. It allows humans to collaborate with machines to create faster and more effectively. For instance, designers can use AI to explore creative variations of an idea, while writers can use it to brainstorm or improve their content. Moreover, it enables personalization, as AI can generate customized recommendations, advertisements, and learning materials based on user preferences.",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 391,
+    "token_count": 68,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "b224d7e1-ffe6-4076-9cf2-345213e5c2c6",
+    "text": "However, generative AI also raises ethical and social concerns. The ability to produce highly realistic text, audio, and images can lead to misinformation, such as deepfakes or fake news. Issues related to copyright, data privacy, and bias in AI-generated content are also growing challenges. Since AI models learn from existing data, they can unintentionally reproduce biases or stereotypes present in that data. Therefore, responsible use, transparency, and regulation are crucial to ensure that generative AI benefits society without causing harm.",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 550,
+    "token_count": 101,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "5fc3fb7d-a8fb-4700-b468-bcd9568bd0ce",
+    "text": "In recent years, companies and researchers have been focusing on making generative AI more safe, explainable, and human-aligned. New frameworks are being developed to detect AI-generated content and to ensure that these systems are used ethically.",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 247,
+    "token_count": 46,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  },
+  {
+    "chunk_id": "10cf2d64-5135-462a-8929-e5419aba3fed",
+    "text": "In conclusion, Generative AI represents a major leap in artificial intelligence, bridging the gap between human creativity and machine intelligence. It has the power to revolutionize industries, enhance productivity, and inspire innovation. Yet, it must be developed and used responsibly to ensure that its immense potential contributes positively to humanity’s future.",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 369,
+    "token_count": 63,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "aa9e45db-7a7e-424a-ad8a-8c88db56f502",
+    "document_name": "GenAI.pdf",
+    "total_chunks": 20
+  }
+]

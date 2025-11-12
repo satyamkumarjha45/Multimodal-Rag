@@ -1,0 +1,414 @@
+[
+  {
+    "chunk_id": "b5d8caab-71e4-4177-889c-fc1b12b026ca",
+    "text": "Title: Agentic AI",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 17,
+    "token_count": 5,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/6adadefc-1709-4ea2-9f96-4f5be3203445_img_1_6bLtTZG.png",
+        "description": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform. The main subject is a sleek, white, humanoid robot with a glowing purple/pink screen face displaying bright blue \"eyes,\" centrally positioned within a prominent neon blue hexagonal outline. The surrounding dark blue platform is intricately detailed with numerous glowing blue, purple, pink, and red digital elements, resembling interconnected circuits, data streams, servers, and microchips, suggesting a complex network or data processing environment. There is no discernible text. The overall aesthetic is high-tech and futuristic, utilizing a dark blue background with vibrant neon lights to convey themes of AI, robotics, machine learning, data science, automation, and advanced digital technology infrastructure. Keywords: AI, Artificial Intelligence, Robot, Robotics, Machine Learning, Automation, Data Science, Digital Technology, Fu...",
+        "alt_text": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://example.com/article",
+        "anchor_text": "https://example.com/article",
+        "context": "For detailed explanation, see this article: https://example.com/article"
+      }
+    ],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "f14966d0-4f7e-4225-a18e-a0e7eadcec6e",
+    "text": "Section 1: Overview",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 19,
+    "token_count": 5,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/6adadefc-1709-4ea2-9f96-4f5be3203445_img_1_6bLtTZG.png",
+        "description": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform. The main subject is a sleek, white, humanoid robot with a glowing purple/pink screen face displaying bright blue \"eyes,\" centrally positioned within a prominent neon blue hexagonal outline. The surrounding dark blue platform is intricately detailed with numerous glowing blue, purple, pink, and red digital elements, resembling interconnected circuits, data streams, servers, and microchips, suggesting a complex network or data processing environment. There is no discernible text. The overall aesthetic is high-tech and futuristic, utilizing a dark blue background with vibrant neon lights to convey themes of AI, robotics, machine learning, data science, automation, and advanced digital technology infrastructure. Keywords: AI, Artificial Intelligence, Robot, Robotics, Machine Learning, Automation, Data Science, Digital Technology, Fu...",
+        "alt_text": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://example.com/article",
+        "anchor_text": "https://example.com/article",
+        "context": "For detailed explanation, see this article: https://example.com/article"
+      }
+    ],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "7cf1681f-b8ca-43b7-90f6-01097c030af2",
+    "text": "This is a sample document for testing the RAG system.",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 53,
+    "token_count": 12,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/6adadefc-1709-4ea2-9f96-4f5be3203445_img_1_6bLtTZG.png",
+        "description": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform. The main subject is a sleek, white, humanoid robot with a glowing purple/pink screen face displaying bright blue \"eyes,\" centrally positioned within a prominent neon blue hexagonal outline. The surrounding dark blue platform is intricately detailed with numerous glowing blue, purple, pink, and red digital elements, resembling interconnected circuits, data streams, servers, and microchips, suggesting a complex network or data processing environment. There is no discernible text. The overall aesthetic is high-tech and futuristic, utilizing a dark blue background with vibrant neon lights to convey themes of AI, robotics, machine learning, data science, automation, and advanced digital technology infrastructure. Keywords: AI, Artificial Intelligence, Robot, Robotics, Machine Learning, Automation, Data Science, Digital Technology, Fu...",
+        "alt_text": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://example.com/article",
+        "anchor_text": "https://example.com/article",
+        "context": "For detailed explanation, see this article: https://example.com/article"
+      }
+    ],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "e5966e91-bd72-40a2-be9f-3f5a555d3640",
+    "text": "Important Resources:",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 20,
+    "token_count": 3,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/6adadefc-1709-4ea2-9f96-4f5be3203445_img_1_6bLtTZG.png",
+        "description": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform. The main subject is a sleek, white, humanoid robot with a glowing purple/pink screen face displaying bright blue \"eyes,\" centrally positioned within a prominent neon blue hexagonal outline. The surrounding dark blue platform is intricately detailed with numerous glowing blue, purple, pink, and red digital elements, resembling interconnected circuits, data streams, servers, and microchips, suggesting a complex network or data processing environment. There is no discernible text. The overall aesthetic is high-tech and futuristic, utilizing a dark blue background with vibrant neon lights to convey themes of AI, robotics, machine learning, data science, automation, and advanced digital technology infrastructure. Keywords: AI, Artificial Intelligence, Robot, Robotics, Machine Learning, Automation, Data Science, Digital Technology, Fu...",
+        "alt_text": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://example.com/article",
+        "anchor_text": "https://example.com/article",
+        "context": "For detailed explanation, see this article: https://example.com/article"
+      }
+    ],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "3e875fe1-58b6-47a4-a824-ee6143dc9109",
+    "text": "Section 2: Key Concepts",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 23,
+    "token_count": 6,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/6adadefc-1709-4ea2-9f96-4f5be3203445_img_1_6bLtTZG.png",
+        "description": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform. The main subject is a sleek, white, humanoid robot with a glowing purple/pink screen face displaying bright blue \"eyes,\" centrally positioned within a prominent neon blue hexagonal outline. The surrounding dark blue platform is intricately detailed with numerous glowing blue, purple, pink, and red digital elements, resembling interconnected circuits, data streams, servers, and microchips, suggesting a complex network or data processing environment. There is no discernible text. The overall aesthetic is high-tech and futuristic, utilizing a dark blue background with vibrant neon lights to convey themes of AI, robotics, machine learning, data science, automation, and advanced digital technology infrastructure. Keywords: AI, Artificial Intelligence, Robot, Robotics, Machine Learning, Automation, Data Science, Digital Technology, Fu...",
+        "alt_text": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://example.com/article",
+        "anchor_text": "https://example.com/article",
+        "context": "For detailed explanation, see this article: https://example.com/article"
+      }
+    ],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "53fd6477-790e-4343-b750-4773c938311e",
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 56,
+    "token_count": 10,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/6adadefc-1709-4ea2-9f96-4f5be3203445_img_1_6bLtTZG.png",
+        "description": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform. The main subject is a sleek, white, humanoid robot with a glowing purple/pink screen face displaying bright blue \"eyes,\" centrally positioned within a prominent neon blue hexagonal outline. The surrounding dark blue platform is intricately detailed with numerous glowing blue, purple, pink, and red digital elements, resembling interconnected circuits, data streams, servers, and microchips, suggesting a complex network or data processing environment. There is no discernible text. The overall aesthetic is high-tech and futuristic, utilizing a dark blue background with vibrant neon lights to convey themes of AI, robotics, machine learning, data science, automation, and advanced digital technology infrastructure. Keywords: AI, Artificial Intelligence, Robot, Robotics, Machine Learning, Automation, Data Science, Digital Technology, Fu...",
+        "alt_text": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://example.com/article",
+        "anchor_text": "https://example.com/article",
+        "context": "For detailed explanation, see this article: https://example.com/article"
+      }
+    ],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "bc8dd26c-f4a9-4e73-af4f-69b343d8fed6",
+    "text": "For detailed explanation, see this article: https://example.com/article",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 71,
+    "token_count": 13,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/6adadefc-1709-4ea2-9f96-4f5be3203445_img_1_6bLtTZG.png",
+        "description": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform. The main subject is a sleek, white, humanoid robot with a glowing purple/pink screen face displaying bright blue \"eyes,\" centrally positioned within a prominent neon blue hexagonal outline. The surrounding dark blue platform is intricately detailed with numerous glowing blue, purple, pink, and red digital elements, resembling interconnected circuits, data streams, servers, and microchips, suggesting a complex network or data processing environment. There is no discernible text. The overall aesthetic is high-tech and futuristic, utilizing a dark blue background with vibrant neon lights to convey themes of AI, robotics, machine learning, data science, automation, and advanced digital technology infrastructure. Keywords: AI, Artificial Intelligence, Robot, Robotics, Machine Learning, Automation, Data Science, Digital Technology, Fu...",
+        "alt_text": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://example.com/article",
+        "anchor_text": "https://example.com/article",
+        "context": "For detailed explanation, see this article: https://example.com/article"
+      }
+    ],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "008fa41a-1d72-476a-9723-b4a4a60de821",
+    "text": "Contact us at: contact@example.com",
+    "page_number": 1,
+    "chunk_index": 0,
+    "char_count": 34,
+    "token_count": 7,
+    "images": [
+      {
+        "url": "/media/images/2025/10/17/6adadefc-1709-4ea2-9f96-4f5be3203445_img_1_6bLtTZG.png",
+        "description": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform. The main subject is a sleek, white, humanoid robot with a glowing purple/pink screen face displaying bright blue \"eyes,\" centrally positioned within a prominent neon blue hexagonal outline. The surrounding dark blue platform is intricately detailed with numerous glowing blue, purple, pink, and red digital elements, resembling interconnected circuits, data streams, servers, and microchips, suggesting a complex network or data processing environment. There is no discernible text. The overall aesthetic is high-tech and futuristic, utilizing a dark blue background with vibrant neon lights to convey themes of AI, robotics, machine learning, data science, automation, and advanced digital technology infrastructure. Keywords: AI, Artificial Intelligence, Robot, Robotics, Machine Learning, Automation, Data Science, Digital Technology, Fu...",
+        "alt_text": "This image is a conceptual 3D digital illustration depicting a futuristic artificial intelligence (AI) robot on a glowing circuit board or digital platform",
+        "page_number": 1
+      }
+    ],
+    "tables": [],
+    "links": [
+      {
+        "url": "https://example.com/article",
+        "anchor_text": "https://example.com/article",
+        "context": "For detailed explanation, see this article: https://example.com/article"
+      }
+    ],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "f9d79fa9-e921-4c05-91c3-03b74fce7565",
+    "text": "Table: Medication Schedule",
+    "page_number": 2,
+    "chunk_index": 0,
+    "char_count": 26,
+    "token_count": 5,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "7933b02b-1e4e-4f5f-ad3a-7708c1aca542",
+    "text": "| Time | Medication | Dosage | Notes |",
+    "page_number": 2,
+    "chunk_index": 0,
+    "char_count": 38,
+    "token_count": 11,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "51c2f58c-e97b-480a-b59e-8a4cf28e7402",
+    "text": "|-------|-----------------|---------|-----------------|",
+    "page_number": 2,
+    "chunk_index": 0,
+    "char_count": 55,
+    "token_count": 11,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "2b79c79c-fe9f-46cc-a712-3144d3204051",
+    "text": "| 8 AM | Medicine A | 10mg | Take with food |",
+    "page_number": 2,
+    "chunk_index": 0,
+    "char_count": 45,
+    "token_count": 16,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "543f4572-36b7-4b9c-907f-61cab0a631e5",
+    "text": "| 2 PM | Medicine B | 5mg | After meals |",
+    "page_number": 2,
+    "chunk_index": 0,
+    "char_count": 41,
+    "token_count": 15,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "dd579c31-43fc-4675-b5e9-a4a6274a879d",
+    "text": "| 8 PM | Medicine A | 10mg | Before sleep |",
+    "page_number": 2,
+    "chunk_index": 0,
+    "char_count": 43,
+    "token_count": 15,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "a03d91bb-864b-4d3f-aa72-392f185c6911",
+    "text": "- Quick Reference Guide",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 23,
+    "token_count": 4,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "17edc63d-b1ca-4226-a87e-0abe920eedbb",
+    "text": "Section 1: Overview",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 19,
+    "token_count": 5,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "297e39dc-03a8-45aa-b8a8-838a4f283f4d",
+    "text": "This is a sample document for testing the RAG system.",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 53,
+    "token_count": 12,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "861cf96a-3b8d-4010-987d-b9d23775af1d",
+    "text": "Important Resources:",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 20,
+    "token_count": 3,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "a12c840e-6699-4309-ada0-3f8402e17846",
+    "text": "Section 2: Key Concepts",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 23,
+    "token_count": 6,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "aeb63175-6635-4d42-9bcf-6cebb6c52042",
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 56,
+    "token_count": 10,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "2ad8f082-24bb-4d52-b96b-a1badeb8a45b",
+    "text": "For detailed explanation, see this article: https://example.com/article",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 71,
+    "token_count": 13,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  },
+  {
+    "chunk_id": "d277536b-477f-49f3-bf77-4aee9d4362b6",
+    "text": "Contact us at: contact@example.com",
+    "page_number": 3,
+    "chunk_index": 0,
+    "char_count": 34,
+    "token_count": 7,
+    "images": [],
+    "tables": [],
+    "links": [],
+    "document_id": "6adadefc-1709-4ea2-9f96-4f5be3203445",
+    "document_name": "Agentic AI.pdf",
+    "total_chunks": 22
+  }
+]
